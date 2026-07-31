@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "sAPxCbGoOSU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Evertsen_Tommy\\Tournament\\Tournament.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Evertsen_Tommy\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.8\\microsoft.aspnetcore.app.internal.assets.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
