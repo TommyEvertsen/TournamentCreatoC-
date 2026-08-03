@@ -223,6 +223,7 @@ main[b-hbvx1suc02] {
 .participantItem[b-9ducg4szl1] {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   background-color: white;
   padding: 0 0rem 0 0.5rem;
   margin-top: 0.4rem;
@@ -242,6 +243,22 @@ main[b-hbvx1suc02] {
 .closeButton:hover[b-9ducg4szl1] {
   background-color: orangered;
   color: black;
+}
+
+.startTournamentContainer[b-9ducg4szl1] {
+  padding: 0 1rem 0 1rem;
+  margin-top: 1.5rem;
+}
+
+.startTournamentButton[b-9ducg4szl1] {
+  border-radius: 5px;
+  background-color: white;
+  transition-duration: 0.4s;
+}
+
+.startTournamentButton:hover[b-9ducg4szl1] {
+  background-color: deepskyblue;
+  border-radius: 10px;
 }
 
 @media (min-width: 641px) {
