@@ -1,4 +1,5 @@
-﻿<div class="top-row ps-3 navbar navbar-dark">
+﻿@using System.Runtime.InteropServices
+<div class="top-row ps-3 navbar navbar-dark">
     <div class="container-fluid">
         <a class="navbar-brand" href="">Tournament creater</a>
     </div>
@@ -24,6 +25,14 @@
                     </div>
             }
         </div>
+
+        <div class="startTournamentContainer">
+         @if(canStart){
+            <button @onclick="startTournament" class="startTournamentButton">Start Tournament</button>
+
+         }
+        </div>
+       
     </nav>
 </div>
 
@@ -33,6 +42,7 @@
     
     private List<string> participants = [];
     private string newParticipant = string.Empty;
+    private bool canStart = false;
 
     private void AddParticipant()
     {
@@ -44,11 +54,24 @@
 
         participants.Add(newParticipant.Trim());
         newParticipant = string.Empty;
+        checkPossibilityForTournament();
     }
 
     private void RemoveParticipant(string participant)
     {
         participants.Remove(participant);
+        checkPossibilityForTournament();
+    }
+
+    public void checkPossibilityForTournament (){
+        if(participants.Count % 2 == 0){
+            canStart = true;
+        }
+        else canStart = false;
+    }
+
+    public void startTournament(){
+        Console.WriteLine("Start");
     }
 
 }

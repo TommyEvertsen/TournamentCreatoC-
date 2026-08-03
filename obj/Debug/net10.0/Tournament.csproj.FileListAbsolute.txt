@@ -81,5 +81,6 @@ C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\refint\Tournament.dll
 C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\Tournament.pdb
 C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\Tournament.genruntimeconfig.cache
 C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\ref\Tournament.dll
-C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\compressed\6tr69ja2gk-{0}-qcmo181rdn-qcmo181rdn.gz
-C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\compressed\yhpcmpfw9r-{0}-qcmo181rdn-qcmo181rdn.gz
+C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\Tournament.sourcelink.json
+C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\compressed\6tr69ja2gk-{0}-yp23khrlvg-yp23khrlvg.gz
+C:\Users\Evertsen_Tommy\Tournament\obj\Debug\net10.0\compressed\yhpcmpfw9r-{0}-yp23khrlvg-yp23khrlvg.gz

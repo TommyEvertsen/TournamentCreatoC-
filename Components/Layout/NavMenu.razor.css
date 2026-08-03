@@ -123,6 +123,7 @@
 .participantItem {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   background-color: white;
   padding: 0 0rem 0 0.5rem;
   margin-top: 0.4rem;
@@ -142,6 +143,22 @@
 .closeButton:hover {
   background-color: orangered;
   color: black;
+}
+
+.startTournamentContainer {
+  padding: 0 1rem 0 1rem;
+  margin-top: 1.5rem;
+}
+
+.startTournamentButton {
+  border-radius: 5px;
+  background-color: white;
+  transition-duration: 0.4s;
+}
+
+.startTournamentButton:hover {
+  background-color: deepskyblue;
+  border-radius: 10px;
 }
 
 @media (min-width: 641px) {
